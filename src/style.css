@@ -2514,3 +2514,17 @@ body,
 .home-view {
   background: transparent !important;
 }
+
+/* ===== Hai bên banner: ảnh kế tiếp làm mờ dưới lớp xanh; khung giữa sáng hơn ===== */
+.ued-panel-side .ued-panel-img,
+.ued-panel-side .ued-stem-graphic-slide {
+  filter: blur(7px) saturate(0.9) !important;
+  transform: scale(1.08);
+}
+.ued-panel-side .ued-side-veil {
+  background: linear-gradient(135deg, rgba(13, 42, 74, 0.55) 0%, rgba(17, 80, 106, 0.5) 55%, rgba(23, 133, 94, 0.45) 100%) !important;
+  backdrop-filter: none !important;
+}
+.ued-panel-center .ued-anim-slide {
+  filter: brightness(1.2) saturate(1.12);
+}

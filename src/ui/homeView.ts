@@ -88,9 +88,6 @@ function renderStemGraphicPanel(isCenter: boolean): string {
 }
 
 function renderPanelVisual(slide: UedCarouselSlide, isCenter: boolean): string {
-  if (!isCenter) {
-    return '<div class="ued-panel-img ued-side-plain" aria-hidden="true"></div>';
-  }
   if (slide.kind === 'stem-graphic') {
     return renderStemGraphicPanel(isCenter);
   }
