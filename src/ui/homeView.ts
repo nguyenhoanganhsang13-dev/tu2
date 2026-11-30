@@ -15,8 +15,8 @@ export const UED_CAROUSEL_SLIDES: ReadonlyArray<UedCarouselSlide> = [
   {
     id: 'slide-campus',
     kind: 'photo',
-    imageUrl: './images/ued-campus.jpg',
-    alt: 'Toàn cảnh Trường Đại học Sư phạm — Đại học Đà Nẵng',
+    imageUrl: './images/stem-hero.jpg',
+    alt: 'Mạng lưới Cơ hội Giáo dục STEM Tiểu học: 6 môn học nối với nhau qua STEM và 3 chủ đề Hệ sinh thái, Cân thăng bằng, Tưới cây tự động',
     caption: 'Cổng thông tin Học phần Sư phạm & Nghiên cứu Chương trình Tiểu học',
     ctaLabel: 'Truy cập vào bài làm Đề 16',
     targetSection: null,
