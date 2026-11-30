@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1600 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true" class="slide-svg">
+<defs>
+ <linearGradient id="h1bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2a4a" /><stop offset=".55" stop-color="#11506a" /><stop offset="1" stop-color="#17855e" /></linearGradient>
+ <radialGradient id="h1glow" cx=".5" cy=".37" r=".5"><stop offset="0" stop-color="#7ee0b8" stop-opacity=".35" /><stop offset="1" stop-color="#7ee0b8" stop-opacity="0" /></radialGradient>
+ <linearGradient id="h1shade" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#06182c" stop-opacity="0" /><stop offset="1" stop-color="#06182c" stop-opacity=".55" /></linearGradient>
+ <pattern id="h1grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05" /></pattern>
+ <filter id="h1sh"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#021020" flood-opacity=".45" /></filter>
+</defs>
+<rect width="1600" height="820" fill="url(#h1bg)" />
+<rect width="1600" height="820" fill="url(#h1grid)" />
+<rect width="1600" height="820" fill="url(#h1glow)" />
+
+<g font-family="'Baloo 2', Arial" fill="#fff" fill-opacity=".13" font-weight="700">
+ <text x="80" y="120" font-size="64">1+2=3</text><text x="90" y="430" font-size="46">△ ○ □</text>
+ <text x="1380" y="600" font-size="52">H₂O</text><text x="1400" y="120" font-size="40">&lt;/&gt;</text>
+ <text x="1420" y="770" font-size="44">π</text><text x="1420" y="430" font-size="38">⚙</text>
+<animateTransform attributeName="transform" type="translate" values="0 0;14 -10;0 0" dur="9s" begin="-0s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+
+<g transform="translate(800 300) scale(.8)">
+ <g stroke="#9cf0cc" stroke-width="4" stroke-opacity=".75" fill="none">
+  <line x1="0" y1="0" x2="0" y2="-250" stroke-dasharray="12 10"><animate attributeName="stroke-dashoffset" values="0;-44.0" dur="1.4s" begin="-0s" repeatCount="indefinite" /></line><line x1="0" y1="0" x2="216" y2="-125" stroke-dasharray="12 10"><animate attributeName="stroke-dashoffset" values="0;-44.0" dur="1.4s" begin="-0s" repeatCount="indefinite" /></line><line x1="0" y1="0" x2="216" y2="125" stroke-dasharray="12 10"><animate attributeName="stroke-dashoffset" values="0;-44.0" dur="1.4s" begin="-0s" repeatCount="indefinite" /></line>
+  <line x1="0" y1="0" x2="0" y2="250" stroke-dasharray="12 10"><animate attributeName="stroke-dashoffset" values="0;-44.0" dur="1.4s" begin="-0s" repeatCount="indefinite" /></line><line x1="0" y1="0" x2="-216" y2="125" stroke-dasharray="12 10"><animate attributeName="stroke-dashoffset" values="0;-44.0" dur="1.4s" begin="-0s" repeatCount="indefinite" /></line><line x1="0" y1="0" x2="-216" y2="-125" stroke-dasharray="12 10"><animate attributeName="stroke-dashoffset" values="0;-44.0" dur="1.4s" begin="-0s" repeatCount="indefinite" /></line>
+  <path d="M0 -250 L216 -125 L216 125 L0 250 L-216 125 L-216 -125 Z" stroke-opacity=".35" stroke-dasharray="10 10" />
+  <path d="M0 -250 L216 125 M216 -125 L-216 125 M-216 -125 L0 250" stroke-opacity=".22" />
+ </g>
+ 
+ <circle r="96" fill="#ffffff" filter="url(#h1sh)"><animateTransform attributeName="transform" type="scale" values="1;1.06;1" dur="2.6s" begin="-0s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></circle>
+ <circle r="84" fill="none" stroke="#17855e" stroke-width="5" stroke-dasharray="14 8"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" begin="-0s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;1.0" keySplines=".45 0 .55 1" /></circle>
+ <text y="12" text-anchor="middle" font-family="'Baloo 2', Arial" font-weight="800" font-size="56" fill="#0d2a4a">STEM</text>
+ <text y="48" text-anchor="middle" font-family="Be Vietnam Pro, Arial" font-weight="700" font-size="20" fill="#17855e">TIỂU HỌC</text>
+ 
+ <g font-family="Be Vietnam Pro, Arial" font-weight="700" font-size="21" text-anchor="middle" fill="#0d2a4a">
+  <g transform="translate(0 -250)" filter="url(#h1sh)"><circle r="62" fill="#ffd166" /><text y="-2" font-size="38">÷×</text><text y="28">Toán</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.2s" begin="-0.0s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+  <g transform="translate(216 -125)" filter="url(#h1sh)"><circle r="62" fill="#8fe3b8" /><text y="-2" font-size="34">🌏</text><text y="28">TNXH</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.2s" begin="-0.5s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+  <g transform="translate(216 125)" filter="url(#h1sh)"><circle r="62" fill="#9fd3ff" /><text y="-2" font-size="34">🔬</text><text y="28">Khoa học</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.2s" begin="-1.0s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+  <g transform="translate(0 250)" filter="url(#h1sh)"><circle r="62" fill="#ffbf7a" /><text y="-2" font-size="34">⚙️</text><text y="28">Công nghệ</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.2s" begin="-1.5s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+  <g transform="translate(-216 125)" filter="url(#h1sh)"><circle r="62" fill="#c9b6ff" /><text y="-2" font-size="34">💻</text><text y="28">Tin học</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.2s" begin="-2.0s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+  <g transform="translate(-216 -125)" filter="url(#h1sh)"><circle r="62" fill="#ff9fb8" /><text y="-2" font-size="34">🎨</text><text y="28">Mĩ thuật</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.2s" begin="-2.5s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+ </g>
+</g>
+
+<g font-family="Be Vietnam Pro, Arial" font-weight="700" font-size="20" fill="#fff">
+ <g transform="translate(420 150)"><rect x="-80" y="-58" width="160" height="116" rx="22" fill="#ffffff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35" />
+  
+  <rect x="-5" y="-6" width="10" height="30" fill="#8a5a2b" /><circle cx="0" cy="-20" r="24" fill="#4ade80" /><circle cx="-16" cy="-10" r="14" fill="#22c55e" /><circle cx="16" cy="-10" r="14" fill="#22c55e" />
+  <text y="46" text-anchor="middle" font-size="17">Hệ sinh thái</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" begin="-4.8999999999999995s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+ <g transform="translate(420 300)"><rect x="-80" y="-58" width="160" height="116" rx="22" fill="#ffffff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35" />
+  
+  <g stroke="#ffd166" stroke-width="5" fill="none" stroke-linecap="round"><line x1="0" y1="-36" x2="0" y2="22" /><line x1="-34" y1="-26" x2="34" y2="-26" /><line x1="-20" y1="22" x2="20" y2="22" />
+  <path d="M-34 -26 L-46 0 H-22 Z M34 -26 L22 0 H46 Z" fill="#ffd166" fill-opacity=".5" /></g>
+  <text y="46" text-anchor="middle" font-size="17">Cân thăng bằng</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" begin="-5.6s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+ <g transform="translate(420 450)"><rect x="-80" y="-58" width="160" height="116" rx="22" fill="#ffffff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35" />
+  
+  <path d="M-30 4 h28 v-18 h30" stroke="#9fd3ff" stroke-width="7" fill="none" stroke-linecap="round" />
+  <path d="M28 -14 q8 14 0 22 q-8 -8 0 -22z" fill="#38bdf8" /><path d="M-36 24 q6 -20 18 -20" stroke="#4ade80" stroke-width="5" fill="none" /><ellipse cx="-24" cy="24" rx="22" ry="5" fill="#8a5a2b" />
+  <circle cx="-2" cy="-34" r="8" fill="#ffd166" />
+  <text y="46" text-anchor="middle" font-size="17">Tưới cây tự động</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" begin="-6.3s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+</g>
+<g font-family="'Baloo 2', Arial" text-anchor="middle" fill="#fff">
+ <g transform="translate(1180 150)"><rect x="-90" y="-58" width="180" height="116" rx="22" fill="#ffffff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35" /><text y="10" font-size="56" font-weight="800" fill="#ffd166">30</text><text y="42" font-family="Be Vietnam Pro, Arial" font-size="17" font-weight="700">YCCĐ · Lớp 1–5</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" begin="-7.0s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+ <g transform="translate(1180 300)"><rect x="-90" y="-58" width="180" height="116" rx="22" fill="#ffffff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35" /><text y="10" font-size="56" font-weight="800" fill="#9fd3ff">22</text><text y="42" font-family="Be Vietnam Pro, Arial" font-size="17" font-weight="700">gợi ý AI</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" begin="-7.699999999999999s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+ <g transform="translate(1180 450)"><rect x="-90" y="-58" width="180" height="116" rx="22" fill="#ffffff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35" /><text y="10" font-size="56" font-weight="800" fill="#9cf0cc">16</text><text y="42" font-family="Be Vietnam Pro, Arial" font-size="17" font-weight="700">kết nối đạt chuẩn</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" begin="-8.399999999999999s" repeatCount="indefinite" additive="sum" calcMode="spline" keyTimes="0.0;0.5;1.0" keySplines=".45 0 .55 1;.45 0 .55 1" /></g>
+</g>
+<rect width="1600" height="820" fill="url(#h1shade)" />
+</svg>

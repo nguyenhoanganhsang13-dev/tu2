@@ -1,9 +1,13 @@
 import { escapeHtml } from '../logic/exporter';
 import { getCarouselNeighbors } from '../logic/router';
+import heroSvg from '../assets/slides/hero.svg?raw';
+import themesSvg from '../assets/slides/themes.svg?raw';
+import networkSvg from '../assets/slides/network.svg?raw';
 
 interface UedCarouselSlide {
   id: string;
-  kind: 'photo' | 'stem-graphic';
+  kind: 'photo' | 'stem-graphic' | 'animated';
+  svg?: string;
   imageUrl?: string;
   alt: string;
   caption: string;
@@ -14,8 +18,8 @@ interface UedCarouselSlide {
 export const UED_CAROUSEL_SLIDES: ReadonlyArray<UedCarouselSlide> = [
   {
     id: 'slide-campus',
-    kind: 'photo',
-    imageUrl: './images/stem-hero.jpg',
+    kind: 'animated',
+    svg: heroSvg,
     alt: 'Mạng lưới Cơ hội Giáo dục STEM Tiểu học: 6 môn học nối với nhau qua STEM và 3 chủ đề Hệ sinh thái, Cân thăng bằng, Tưới cây tự động',
     caption: 'Cổng thông tin Học phần Sư phạm & Nghiên cứu Chương trình Tiểu học',
     ctaLabel: 'Truy cập vào bài làm Đề 16',
@@ -23,9 +27,9 @@ export const UED_CAROUSEL_SLIDES: ReadonlyArray<UedCarouselSlide> = [
   },
   {
     id: 'slide-pond',
-    kind: 'photo',
-    imageUrl: './images/ued-pond.jpg',
-    alt: 'Hồ sen và không gian xanh sư phạm tại Trường Đại học Sư phạm',
+    kind: 'animated',
+    svg: themesSvg,
+    alt: '3 chủ đề STEM: Hệ sinh thái, Cân thăng bằng, Tưới cây tự động',
     caption: '3 Chủ đề STEM tích hợp kèm mô hình 3D trực quan cho học sinh Tiểu học',
     ctaLabel: 'Xem 3 Chủ đề STEM & 3D',
     targetSection: 'sec-themes',
@@ -40,9 +44,9 @@ export const UED_CAROUSEL_SLIDES: ReadonlyArray<UedCarouselSlide> = [
   },
   {
     id: 'slide-globe',
-    kind: 'photo',
-    imageUrl: './images/ued-globe.jpg',
-    alt: 'Biểu tượng Quả địa cầu UED tại khuôn viên Trường Đại học Sư phạm',
+    kind: 'animated',
+    svg: networkSvg,
+    alt: 'Mạng lưới 30 yêu cầu cần đạt của 6 môn học Tiểu học',
     caption: 'Đề 16: Mạng lưới Cơ hội Giáo dục STEM từ 30 YCCĐ cấp Tiểu học',
     ctaLabel: 'Mở Mạng lưới Cơ hội STEM',
     targetSection: 'sec-network',
@@ -86,6 +90,9 @@ function renderStemGraphicPanel(isCenter: boolean): string {
 function renderPanelVisual(slide: UedCarouselSlide, isCenter: boolean): string {
   if (slide.kind === 'stem-graphic') {
     return renderStemGraphicPanel(isCenter);
+  }
+  if (slide.kind === 'animated' && slide.svg) {
+    return `<div class="ued-panel-img ued-anim-slide" role="img" aria-label="${escapeHtml(slide.alt)}">${slide.svg}</div>`;
   }
   return `<img src="${escapeHtml(slide.imageUrl ?? '')}" alt="${escapeHtml(slide.alt)}" class="ued-panel-img ${slide.id !== 'slide-campus' && isCenter ? 'is-boosted-photo' : ''}" />`;
 }
@@ -282,6 +289,12 @@ export function renderHomeView(params: {
       </div>
     </footer>
   `;
+
+  const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  container.querySelectorAll<SVGSVGElement>('.ued-anim-slide svg').forEach((svg) => {
+    const isSide = svg.closest('.ued-panel-side') !== null;
+    if (reduceMotion || isSide) svg.pauseAnimations();
+  });
 
   container.querySelector('#ued-brand-home')?.addEventListener('click', (e) => {
     e.preventDefault();
