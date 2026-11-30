@@ -2438,3 +2438,79 @@ body {
 .ued-panel-side .ued-side-plain {
   filter: none;
 }
+
+/* ===== Nền theo đúng màu xanh của banner chính (#0d2a4a → #11506a → #17855e) ===== */
+.ued-side-plain,
+.ued-panel-left .ued-side-plain {
+  background: linear-gradient(135deg, #0d2a4a 0%, #11506a 55%, #17855e 100%);
+}
+.ued-panel-side:has(.ued-side-plain) .ued-side-veil {
+  background: transparent;
+}
+.ued-hero-carousel {
+  background: #0d2a4a;
+}
+html,
+body,
+.home-view {
+  background: linear-gradient(160deg, #0d2a4a 0%, #11506a 55%, #17855e 100%) fixed #0d2a4a;
+}
+.home-view {
+  min-height: 100vh;
+  --ued-blue: #11506a;
+  --ued-blue-deep: #0d2a4a;
+  --ued-ink: #0d2a4a;
+}
+.ued-top-bar-strip {
+  background: linear-gradient(90deg, #0d2a4a 0%, #11506a 55%, #17855e 100%);
+}
+.ued-btn-primary {
+  background: linear-gradient(135deg, #0d2a4a 0%, #11506a 60%, #17855e 100%) !important;
+  border-color: #0d2a4a !important;
+}
+.ued-footer {
+  background: rgba(5, 20, 38, 0.55);
+  border-top-color: #17855e;
+}
+.ued-footer-btn:not(.is-outline) {
+  color: #0d2a4a;
+}
+.classroom-topbar .btn-primary,
+.hero-actions .btn-primary {
+  background: linear-gradient(135deg, #11506a, #17855e);
+  border-color: #0d2a4a;
+}
+.section-tinted {
+  background: rgba(255, 255, 255, 0.04);
+}
+.workbench-section > .container > .section-heading h2,
+.filter-workbench .section-heading h2,
+.workbench-section > .container > .section-heading p,
+.filter-workbench .section-heading p {
+  color: #ffffff;
+}
+.workbench-section > .container > .section-heading p,
+.filter-workbench .section-heading p {
+  color: rgba(255, 255, 255, 0.82);
+}
+.hero-guide-card {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+.deep-details {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.classroom-footer {
+  background: rgba(5, 20, 38, 0.55);
+  color: #fff;
+}
+.classroom-footer strong,
+.classroom-footer p {
+  color: #fff;
+}
+.classroom-footer a {
+  color: #9cf0cc;
+}
+.home-view {
+  background: transparent !important;
+}
