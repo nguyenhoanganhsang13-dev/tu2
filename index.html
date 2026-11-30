@@ -41,19 +41,18 @@
           </a>
 
           <nav class="topbar-nav" aria-label="Điều hướng phần nội dung">
-            <a class="nav-pill is-active" href="#sec-network">Mạng lưới</a>
-            <a class="nav-pill" href="#sec-analysis">Biểu đồ &amp; Ma trận</a>
-            <a class="nav-pill" href="#sec-themes">3 Chủ đề &amp; 3D</a>
-            <a class="nav-pill" href="#sec-evidence">Bảng minh chứng</a>
-            <a class="nav-pill" href="#sec-academic">Phương pháp &amp; Bảo vệ</a>
+            <a class="nav-pill is-active" href="#sec-themes">Chủ đề &amp; 3D</a>
+            <a class="nav-pill" href="#sec-network">Bản đồ kết nối</a>
+            <a class="nav-pill" href="#sec-analysis">Số liệu</a>
+            <a class="nav-pill" href="#sec-deep">Tư liệu chuyên sâu</a>
           </nav>
 
           <div class="topbar-actions">
             <button id="btn-back-home" class="btn-secondary btn-sm" type="button">
-              Về trang chủ UED
+              ← Trang chủ
             </button>
             <button id="btn-open-3d-hub" class="btn-amber" type="button">
-              Mở xưởng 3D
+              Xem mô hình 3D
             </button>
           </div>
         </div>
@@ -64,38 +63,66 @@
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="hero-context-badge">
-              Đề 16 • Phân tích chương trình &amp; Trí tuệ nhân tạo có kiểm chứng
+              Đề 16 • Học phần Phân tích &amp; Phát triển Chương trình Tiểu học
             </p>
             <h1>Mạng lưới Cơ hội Giáo dục STEM trong Chương trình Tiểu học</h1>
             <p class="hero-lead">
-              Hệ thống hóa 30 Yêu cầu cần đạt từ 6 môn học (Toán, TNXH, Khoa học, Công nghệ,
-              Tin học, Mĩ thuật), kiểm định 22 gợi ý kết nối AI theo 3 tiêu chí sư phạm và hình
-              thành 3 chủ đề STEM gắn mô hình 3D trực quan.
+              Trang này cho thấy 6 môn học ở Tiểu học (Toán, Tự nhiên &amp; Xã hội, Khoa học,
+              Công nghệ, Tin học, Mĩ thuật) có thể kết hợp với nhau thế nào để tạo thành
+              <b>3 bài học STEM</b>, mỗi bài có một <b>mô hình 3D</b> để xem trực tiếp.
             </p>
             <div class="hero-actions">
-              <a class="btn-primary" href="#sec-network">Khám phá mạng lưới cơ hội</a>
-              <button id="btn-download-full-json" class="btn-secondary" type="button">
-                Tải hồ sơ dữ liệu (JSON)
-              </button>
+              <a class="btn-primary" href="#sec-themes">Bắt đầu xem →</a>
+              <a class="btn-secondary" href="#sec-network">Xem bản đồ kết nối</a>
             </div>
           </div>
 
-          <aside class="hero-summary-card" aria-label="Tóm tắt quy trình 6 nhiệm vụ">
-            <h2>Bản đồ 6 nhiệm vụ thực hành</h2>
-            <ol class="mini-task-list">
-              <li><span>31</span> Trích xuất 30 YCCĐ từ 6 môn (Lớp 1–5)</li>
-              <li><span>32</span> Định nghĩa 3 tiêu chí: Thực tiễn, Liên môn, EDP</li>
-              <li><span>33</span> Kiểm chứng AI: giữ 16 kết nối, loại 6 kết nối lỗi</li>
-              <li><span>34</span> Lập ma trận 6×5 &amp; đồ thị mạng lưới cơ hội</li>
-              <li><span>35</span> Thiết kế Dashboard lọc môn, lớp, chủ đề</li>
-              <li><span>36</span> Đề xuất 3 chủ đề STEM kèm sản phẩm 3D</li>
+          <aside class="hero-guide-card" aria-label="Cách xem trang này">
+            <h2>Xem trang này trong 3 bước</h2>
+            <ol class="guide-steps">
+              <li>
+                <span class="guide-icon" aria-hidden="true">🧩</span>
+                <div><strong>Xem 3 chủ đề STEM</strong><small>Mỗi chủ đề là một bài học, kèm mô hình 3D xoay được.</small></div>
+              </li>
+              <li>
+                <span class="guide-icon" aria-hidden="true">🕸️</span>
+                <div><strong>Khám phá bản đồ kết nối</strong><small>Bấm vào chấm tròn hoặc đường nối để đọc giải thích.</small></div>
+              </li>
+              <li>
+                <span class="guide-icon" aria-hidden="true">📊</span>
+                <div><strong>Xem số liệu tổng hợp</strong><small>Biểu đồ và bảng theo môn, theo lớp.</small></div>
+              </li>
             </ol>
           </aside>
         </div>
       </section>
 
+      <section id="sec-themes" class="workbench-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="step-badge">Bước 1</span>
+              <h2>3 chủ đề STEM và mô hình 3D</h2>
+              <p>
+                Ba bài học STEM được xây dựng từ những môn học kết nối tốt nhất với nhau. Bấm nút
+                xanh để xem mô hình 3D, hoặc bấm “Xem giáo án” để đọc kế hoạch bài dạy.
+              </p>
+            </div>
+          </div>
+
+          <div id="themes-grid" class="themes-grid"></div>
+        </div>
+      </section>
+
       <section class="filter-workbench" aria-label="Bộ lọc đa chiều toàn bảng">
         <div class="container">
+          <div class="section-heading section-heading-compact">
+            <div>
+              <span class="step-badge">Bước 2</span>
+              <h2>Bản đồ kết nối giữa các môn học</h2>
+              <p>Chọn một môn bên dưới để chỉ xem các kết nối của môn đó. Bản đồ, số liệu và bảng sẽ tự cập nhật theo.</p>
+            </div>
+          </div>
           <div class="filter-bar">
             <div class="filter-subjects" role="group" aria-label="Lọc theo môn học">
               <button class="subject-chip is-active" data-subject="all" type="button">
@@ -151,6 +178,8 @@
               </button>
             </div>
 
+            <details class="advanced-filter">
+              <summary>Lọc thêm theo lớp, chủ đề, kết quả kiểm chứng hoặc tìm theo mã</summary>
             <div class="filter-controls-row">
               <label class="control-field">
                 <span>Khối lớp</span>
@@ -197,6 +226,7 @@
                 Đặt lại lọc
               </button>
             </div>
+            </details>
 
             <p id="filter-status-text" class="filter-status-text" aria-live="polite"></p>
           </div>
@@ -213,10 +243,11 @@
         <div class="container">
           <div class="section-heading">
             <div>
-              <h2>Mạng lưới Cơ hội STEM &amp; Thanh tra Minh chứng</h2>
+              <h2>Mạng lưới cơ hội STEM</h2>
               <p>
-                Bấm vào bất kỳ nút YCCĐ hoặc đường nối nào trên sơ đồ để xem tài liệu gốc Thông
-                tư 32/2018, điểm đánh giá 3 tiêu chí và lý do giữ hoặc loại kết nối AI.
+                Mỗi chấm tròn là một yêu cầu cần đạt (YCCĐ) của một môn học. Đường nối xanh là hai
+                nội dung dạy chung được; đường đỏ nét đứt là gợi ý đã bị loại. Bấm vào chấm hoặc
+                đường nối để đọc giải thích ở khung bên cạnh.
               </p>
             </div>
           </div>
@@ -264,10 +295,11 @@
         <div class="container">
           <div class="section-heading">
             <div>
-              <h2>Phân tích Đa chiều &amp; Ma trận Môn – Lớp – Chủ đề</h2>
+              <span class="step-badge">Bước 3</span>
+              <h2>Số liệu tổng hợp</h2>
               <p>
-                Hai biểu đồ phân tích định lượng kết hợp ma trận 6 môn × 5 lớp phản ánh đúng
-                cấu trúc môn học bắt buộc theo Thông tư 32/2018/TT-BGDĐT.
+                Biểu đồ cho biết mỗi môn có bao nhiêu nội dung và bao nhiêu kết nối. Bảng bên
+                dưới xếp theo môn và lớp: bấm vào một ô để lọc nhanh cả trang.
               </p>
             </div>
           </div>
@@ -306,22 +338,29 @@
         </div>
       </section>
 
-      <section id="sec-themes" class="workbench-section">
+      <section id="sec-deep" class="deep-wrap">
         <div class="container">
-          <div class="section-heading">
-            <div>
-              <h2>3 Chủ đề STEM Tiểu học Đề xuất &amp; Mô hình 3D Trực quan</h2>
-              <p>
-                Ba cụm kết nối có mật độ liên môn và điểm tiêu chí cao nhất được phát triển thành
-                kế hoạch bài dạy STEM 5 bước EDP, gắn trực tiếp với 3 sản phẩm mô hình 3D.
-              </p>
-            </div>
-          </div>
-
-          <div id="themes-grid" class="themes-grid"></div>
-        </div>
-      </section>
-
+          <details class="deep-details">
+            <summary>
+              <span class="deep-icon" aria-hidden="true">📚</span>
+              <span>
+                <strong>Tư liệu chuyên sâu (dành cho giảng viên)</strong>
+                <small>6 nhiệm vụ thực hành, bảng tra cứu mã YCCĐ, phương pháp, nhật ký AI và câu hỏi bảo vệ. Bấm để mở.</small>
+              </span>
+            </summary>
+            <div class="deep-body">
+          <aside class="hero-summary-card deep-tasks" aria-label="Tóm tắt quy trình 6 nhiệm vụ">
+              <h2>Bản đồ 6 nhiệm vụ thực hành</h2>
+              <ol class="mini-task-list">
+                <li><span>31</span> Trích xuất 30 YCCĐ từ 6 môn (Lớp 1–5)</li>
+                <li><span>32</span> Định nghĩa 3 tiêu chí: Thực tiễn, Liên môn, EDP</li>
+                <li><span>33</span> Kiểm chứng AI: giữ 16 kết nối, loại 6 kết nối lỗi</li>
+                <li><span>34</span> Lập ma trận 6×5 &amp; đồ thị mạng lưới cơ hội</li>
+                <li><span>35</span> Thiết kế Dashboard lọc môn, lớp, chủ đề</li>
+                <li><span>36</span> Đề xuất 3 chủ đề STEM kèm sản phẩm 3D</li>
+              </ol>
+            </aside>
+  
       <section id="sec-evidence" class="workbench-section section-tinted">
         <div class="container">
           <div class="section-heading">
@@ -334,6 +373,11 @@
             </div>
           </div>
 
+          <div class="deep-actions">
+            <button id="btn-download-full-json" class="btn-secondary" type="button">
+              Tải hồ sơ dữ liệu (JSON)
+            </button>
+          </div>
           <div id="evidence-table-host" class="table-card"></div>
         </div>
       </section>
@@ -351,6 +395,10 @@
           </div>
 
           <div id="academic-hub" class="academic-card"></div>
+        </div>
+      </section>
+            </div>
+          </details>
         </div>
       </section>
     </main>

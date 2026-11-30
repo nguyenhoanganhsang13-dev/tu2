@@ -201,9 +201,9 @@ export function renderHomeView(params: {
             </span>
             <h1>Mạng lưới Cơ hội Giáo dục STEM trong Chương trình Tiểu học</h1>
             <p class="ued-spotlight-desc">
-              Sản phẩm tích hợp đầy đủ 6 nhiệm vụ thực hành: trích xuất <b>30 YCCĐ từ 6 môn</b>
-              (TT 32/2018), sàng lọc <b>22 gợi ý AI</b> còn <b>16 kết nối đạt chuẩn</b>, lập ma
-              trận Môn–Lớp 6×5 và đề xuất <b>3 chủ đề STEM</b> gắn trực quan với 3 mô hình 3D.
+              Từ <b>30 yêu cầu cần đạt</b> của <b>6 môn học</b> Tiểu học, bài làm tìm ra
+              <b>16 cách kết nối</b> các môn với nhau và xây dựng <b>3 bài học STEM</b>, mỗi bài
+              có một mô hình 3D để xem trực tiếp.
             </p>
           </div>
 
@@ -215,7 +215,7 @@ export function renderHomeView(params: {
               data-enter-section="top"
             >
               <strong>Truy cập vào bài làm Đề 16</strong>
-              <small>Mở đầy đủ Mạng lưới 30 YCCĐ, Ma trận 6×5, Bộ lọc Dashboard &amp; Nhật ký AI</small>
+              <small>Xem toàn bộ bài làm: chủ đề STEM, bản đồ kết nối và số liệu</small>
             </button>
             <button
               type="button"
@@ -229,34 +229,28 @@ export function renderHomeView(params: {
         </article>
 
         <div class="ued-module-grid" aria-label="Lối tắt các phần trong Đề 16">
+          <button type="button" class="ued-module-card" data-enter-section="sec-themes">
+            <span class="ued-mod-icon" aria-hidden="true">🧩</span>
+            <strong>3 chủ đề STEM</strong>
+            <small>Hệ sinh thái, Cân thăng bằng, Tưới cây tự động</small>
+          </button>
+
+          <button type="button" class="ued-module-card" data-home-open-3d="#he-sinh-thai">
+            <span class="ued-mod-icon" aria-hidden="true">🧊</span>
+            <strong>Mô hình 3D</strong>
+            <small>Xoay, phóng to từng mô hình ngay trên trang</small>
+          </button>
+
           <button type="button" class="ued-module-card" data-enter-section="sec-network">
-            <span class="ued-mod-num">NV 31–34</span>
-            <strong>Mạng lưới Cơ hội STEM</strong>
-            <small>Đồ thị 30 YCCĐ &amp; Thanh tra 22 kết nối</small>
+            <span class="ued-mod-icon" aria-hidden="true">🕸️</span>
+            <strong>Bản đồ kết nối</strong>
+            <small>Các môn học liên kết với nhau thế nào</small>
           </button>
 
           <button type="button" class="ued-module-card" data-enter-section="sec-analysis">
-            <span class="ued-mod-num">NV 34–35</span>
-            <strong>Biểu đồ &amp; Ma trận 6×5</strong>
-            <small>2 biểu đồ định lượng &amp; lọc Môn–Lớp</small>
-          </button>
-
-          <button type="button" class="ued-module-card" data-enter-section="sec-themes">
-            <span class="ued-mod-num">NV 36</span>
-            <strong>3 Chủ đề STEM &amp; Mô hình 3D</strong>
-            <small>Hệ sinh thái • Cân thăng bằng • Tưới cây</small>
-          </button>
-
-          <button type="button" class="ued-module-card" data-enter-section="sec-evidence">
-            <span class="ued-mod-num">Dữ liệu</span>
-            <strong>Bảng YCCĐ &amp; Minh chứng</strong>
-            <small>Tra mã TT 32/2018 &amp; xuất CSV/JSON</small>
-          </button>
-
-          <button type="button" class="ued-module-card" data-enter-section="sec-academic">
-            <span class="ued-mod-num">Bảo vệ</span>
-            <strong>Phương pháp &amp; Prompt AI</strong>
-            <small>6 phiên nhật ký AI &amp; Công cụ kiểm định</small>
+            <span class="ued-mod-icon" aria-hidden="true">📊</span>
+            <strong>Số liệu</strong>
+            <small>Biểu đồ và bảng theo môn, theo lớp</small>
           </button>
         </div>
       </div>

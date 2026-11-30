@@ -114,6 +114,17 @@ const els = {
   btnDownloadFullJson: getEl<HTMLButtonElement>('btn-download-full-json'),
 };
 
+/** Mở các khối <details> đang thu gọn chứa phần cần tới, rồi trả về phần tử đó. */
+function revealSection(id: string): HTMLElement | null {
+  const el = document.getElementById(id);
+  let node: HTMLElement | null = el;
+  while (node) {
+    if (node instanceof HTMLDetailsElement) node.open = true;
+    node = node.parentElement;
+  }
+  return el;
+}
+
 function openDossierModal(theme: StemThemeDossier): void {
   els.dossierBadge.textContent = `${theme.code} • ${theme.gradeBand} • ${theme.duration}`;
   els.dossierTitle.textContent = theme.title;
@@ -302,7 +313,7 @@ function renderAll(): void {
     yccdMap: YCCD_MAP,
     onInspectYccd: (id) => {
       selectAndScrollToInspector({ kind: 'yccd', id });
-      document.getElementById('sec-network')?.scrollIntoView({ behavior: 'smooth' });
+      revealSection('sec-network')?.scrollIntoView({ behavior: 'smooth' });
     },
     onOpenDossier: openDossierModal,
     onOpen3D: (theme) => open3DModal(theme.gallery3dHash),
@@ -331,11 +342,11 @@ function renderAll(): void {
     },
     onInspectYccd: (id) => {
       selectAndScrollToInspector({ kind: 'yccd', id });
-      document.getElementById('sec-network')?.scrollIntoView({ behavior: 'smooth' });
+      revealSection('sec-network')?.scrollIntoView({ behavior: 'smooth' });
     },
     onInspectConnection: (id) => {
       selectAndScrollToInspector({ kind: 'connection', id });
-      document.getElementById('sec-network')?.scrollIntoView({ behavior: 'smooth' });
+      revealSection('sec-network')?.scrollIntoView({ behavior: 'smooth' });
     },
     onExportCsv: () => {
       if (state.tableTab === 'yccd') {
@@ -498,7 +509,7 @@ function navigateToAssignment(sectionId: string | null): void {
   applyViewVisibility();
   if (sectionId) {
     window.requestAnimationFrame(() => {
-      document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+      revealSection(sectionId)?.scrollIntoView({ behavior: 'smooth' });
     });
   } else {
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -515,7 +526,7 @@ window.addEventListener('hashchange', () => {
   applyViewVisibility();
   if (nextRoute.view === 'assignment' && nextRoute.sectionId) {
     window.requestAnimationFrame(() => {
-      document.getElementById(nextRoute.sectionId!)?.scrollIntoView({ behavior: 'smooth' });
+      revealSection(nextRoute.sectionId!)?.scrollIntoView({ behavior: 'smooth' });
     });
   } else {
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -547,6 +558,6 @@ if ('IntersectionObserver' in window) {
 applyViewVisibility();
 if (initialRoute.view === 'assignment' && initialRoute.sectionId) {
   window.requestAnimationFrame(() => {
-    document.getElementById(initialRoute.sectionId!)?.scrollIntoView({ behavior: 'auto' });
+    revealSection(initialRoute.sectionId!)?.scrollIntoView({ behavior: 'auto' });
   });
 }

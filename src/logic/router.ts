@@ -12,6 +12,7 @@ const ASSIGNMENT_SECTIONS = new Set([
   'sec-themes',
   'sec-evidence',
   'sec-academic',
+  'sec-deep',
 ]);
 
 /**
