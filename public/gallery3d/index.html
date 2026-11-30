@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phòng triển lãm mô hình 3D — Hệ sinh thái thu nhỏ STEM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-jS2GjPjb.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-MMER0tob.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-C0lpVtNm.css">
+  </head>
+  <body>
+    <div id="app">
+      <div id="canvas-host" aria-label="Không gian triển lãm mô hình 3D hệ sinh thái thu nhỏ"></div>
+      <div id="floating-badges" aria-hidden="false"></div>
+      <div id="hover-tooltip" class="hover-tooltip" hidden></div>
+
+      <header id="top-bar" class="top-bar">
+        <div class="brand-block">
+          <div id="brand-emblem" class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+              <circle cx="14" cy="14" r="12" stroke="#1F7A54" stroke-width="2" fill="#E6F4EC" />
+              <path d="M14 21V11" stroke="#1F7A54" stroke-width="2" stroke-linecap="round" />
+              <path
+                d="M14 14C10 14 8 10.5 9.5 7.5C12.5 8 14.5 10.5 14 14Z"
+                fill="#1F7A54"
+              />
+              <path
+                d="M14 15.5C17.5 15.5 19.5 12.5 18.5 9.5C15.5 10 13.8 12.2 14 15.5Z"
+                fill="#0E7C99"
+              />
+            </svg>
+          </div>
+          <div>
+            <h1 id="gallery-title" class="gallery-title">Phòng triển lãm mô hình hệ sinh thái thu nhỏ</h1>
+            <p id="gallery-subtitle" class="gallery-subtitle">Môn Tự nhiên và Xã hội — Sản phẩm STEM trực quan 3D</p>
+          </div>
+        </div>
+
+        <div id="room-switcher" class="room-switcher" role="tablist" aria-label="Chọn chế độ tham quan">
+          <button
+            class="room-tab is-active"
+            data-tour="hall"
+            type="button"
+            role="tab"
+            aria-selected="true"
+          >
+            Toàn phòng
+          </button>
+          <button
+            class="room-tab"
+            data-room="ecosystem"
+            type="button"
+            role="tab"
+            aria-selected="false"
+          >
+            1. Hệ sinh thái
+          </button>
+          <button
+            class="room-tab"
+            data-room="scale"
+            type="button"
+            role="tab"
+            aria-selected="false"
+          >
+            2. Thang đo
+          </button>
+          <button
+            class="room-tab"
+            data-room="irrigation"
+            type="button"
+            role="tab"
+            aria-selected="false"
+          >
+            3. Tưới cây
+          </button>
+        </div>
+
+        <nav class="zone-nav" aria-label="Chọn khu vực tham quan">
+          <div id="zone-pills" class="zone-pills"></div>
+        </nav>
+
+        <div class="top-actions">
+          <button
+            id="btn-mobile-layers"
+            class="icon-pill mobile-only"
+            type="button"
+            aria-expanded="false"
+          >
+            Tách lớp
+          </button>
+          <button
+            id="btn-mobile-info"
+            class="icon-pill mobile-only"
+            type="button"
+            aria-expanded="false"
+          >
+            Chi tiết
+          </button>
+          <button id="btn-presentation" class="icon-pill" type="button" title="Ẩn bảng điều khiển">
+            Toàn màn hình
+          </button>
+        </div>
+      </header>
+
+      <aside id="left-rail" class="side-panel left-rail" aria-label="Bảng tách lớp mô hình">
+        <div class="panel-header">
+          <div>
+            <h2 id="left-panel-title" class="panel-title">Tách lớp mô hình</h2>
+            <p id="left-panel-hint" class="panel-hint">Kéo thanh trượt hoặc nhấn chọn từng tầng</p>
+          </div>
+          <button id="btn-collapse-left" class="collapse-btn" type="button" title="Thu gọn bảng">
+            Thu gọn
+          </button>
+        </div>
+
+        <div class="explode-controls">
+          <div class="preset-row" role="group" aria-label="Mức độ tách lớp">
+            <button class="preset-btn is-active" data-preset="assembled" type="button">
+              Lắp ráp
+            </button>
+            <button class="preset-btn" data-preset="medium" type="button">Tách vừa</button>
+            <button class="preset-btn" data-preset="full" type="button">Tách toàn phần</button>
+          </div>
+
+          <label class="slider-row" for="explode-slider">
+            <span>Độ tách lớp</span>
+            <output id="explode-value" for="explode-slider">0%</output>
+          </label>
+          <input
+            id="explode-slider"
+            class="explode-slider"
+            type="range"
+            min="0"
+            max="100"
+            value="0"
+            step="1"
+          />
+        </div>
+
+        <div id="layer-list" class="layer-list" role="list"></div>
+
+        <div class="panel-footer-actions">
+          <button id="btn-show-all" class="subtle-link-btn" type="button">
+            Hiện tất cả 7 tầng
+          </button>
+        </div>
+      </aside>
+
+      <aside id="right-placard" class="side-panel right-placard" aria-label="Thông tin chi tiết tầng">
+        <div class="panel-header">
+          <div>
+            <span id="placard-tier-tag" class="tier-pill">Tầng 5</span>
+            <h2 id="placard-title" class="panel-title">Thực vật rừng & Động vật trên cạn</h2>
+          </div>
+          <button id="btn-collapse-right" class="collapse-btn" type="button" title="Thu gọn bảng">
+            Thu gọn
+          </button>
+        </div>
+
+        <div class="placard-body">
+          <p id="placard-summary" class="placard-summary"></p>
+
+          <div class="placard-actions">
+            <button id="btn-isolate" class="primary-outline-btn" type="button">
+              Cô lập tầng này
+            </button>
+            <button id="btn-focus-layer" class="subtle-btn" type="button">Phóng to tầng</button>
+          </div>
+
+          <div id="scale-principle-card" class="scale-principle-card" hidden>
+            <h3 class="section-heading">Nguyên lí hoạt động của cân</h3>
+            <p class="principle-quote">
+              Khi hai bên có khối lượng bằng nhau, thanh cân nằm ngang; khi chênh lệch, thanh cân
+              nghiêng.
+            </p>
+            <div id="scale-formula-readout" class="scale-formula-readout"></div>
+            <div class="notch-selector-grid">
+              <div class="notch-row">
+                <span>Khấc trái:</span>
+                <div id="left-notch-btns" class="notch-btns" role="group" aria-label="Chọn khấc treo trái"></div>
+              </div>
+              <div class="notch-row">
+                <span>Khấc phải:</span>
+                <div id="right-notch-btns" class="notch-btns" role="group" aria-label="Chọn khấc treo phải"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="irrig-principle-card" class="irrig-principle-card" hidden>
+            <h3 class="section-heading">Nguyên lí tưới cây tự động</h3>
+            <p class="principle-quote">
+              Khi đất khô, cảm biến gửi tín hiệu để bộ điều khiển kích hoạt máy bơm.
+            </p>
+            <div id="irrig-pipeline" class="irrig-pipeline" aria-label="Chuỗi điều khiển tự động">
+              <span class="pipeline-step" data-step="soil">1. Đất</span>
+              <span class="pipeline-arrow">→</span>
+              <span class="pipeline-step" data-step="sensor">2. Cảm biến</span>
+              <span class="pipeline-arrow">→</span>
+              <span class="pipeline-step" data-step="board">3. Bo mạch</span>
+              <span class="pipeline-arrow">→</span>
+              <span class="pipeline-step" data-step="pump">4. Máy bơm</span>
+            </div>
+            <div class="notch-row">
+              <span>Ngưỡng đất khô:</span>
+              <div id="irrig-threshold-btns" class="threshold-btns" role="group" aria-label="Chọn ngưỡng kích hoạt bơm">
+                <button class="threshold-btn" data-threshold="25" type="button">25%</button>
+                <button class="threshold-btn is-active" data-threshold="45" type="button">45%</button>
+                <button class="threshold-btn" data-threshold="60" type="button">60%</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h3 id="subcomponent-heading" class="section-heading">Các bộ phận chi tiết trong tầng</h3>
+            <div id="subcomponent-list" class="subcomponent-list"></div>
+          </div>
+
+          <div id="selected-part-card" class="selected-part-card"></div>
+
+          <div class="section-block">
+            <h3 class="section-heading">Vật liệu sử dụng</h3>
+            <div id="material-tags" class="material-tags"></div>
+          </div>
+
+          <div class="stem-callout">
+            <h3 class="section-heading">Kiến thức STEM tích hợp</h3>
+            <p id="placard-stem-note"></p>
+          </div>
+        </div>
+      </aside>
+
+      <footer id="bottom-dock" class="bottom-dock" aria-label="Điều khiển mô phỏng và bài học">
+        <div id="eco-dock-group" class="dock-group">
+          <button id="btn-pump" class="sim-toggle is-on" type="button">Máy bơm mini</button>
+          <button id="btn-led" class="sim-toggle is-on" type="button">Đèn LED mặt trời</button>
+          <button id="btn-rain" class="sim-toggle is-on" type="button">Mưa và tuần hoàn</button>
+          <button id="btn-math" class="sim-toggle" type="button">Thước đo Toán học</button>
+        </div>
+
+        <div id="scale-dock-group" class="scale-dock-panel" hidden>
+          <div class="scale-pan-row">
+            <div class="pan-control is-left">
+              <span class="pan-label">Đĩa trái: <strong id="left-mass-value">30g</strong></span>
+              <button
+                id="btn-left-pop"
+                class="weight-btn is-remove"
+                type="button"
+                title="Bớt quả cân cuối bên trái"
+              >
+                −1
+              </button>
+              <button class="weight-btn" data-side="left" data-grams="10" type="button">+10g</button>
+              <button class="weight-btn" data-side="left" data-grams="20" type="button">+20g</button>
+              <button class="weight-btn is-brass" data-side="left" data-grams="50" type="button">
+                +50g
+              </button>
+            </div>
+
+            <div id="balance-status-pill" class="balance-status-pill is-balanced">
+              Cân bằng · 0.0°
+            </div>
+
+            <div class="pan-control is-right">
+              <span class="pan-label">Đĩa phải: <strong id="right-mass-value">30g</strong></span>
+              <button
+                id="btn-right-pop"
+                class="weight-btn is-remove"
+                type="button"
+                title="Bớt quả cân cuối bên phải"
+              >
+                −1
+              </button>
+              <button class="weight-btn" data-side="right" data-grams="10" type="button">
+                +10g
+              </button>
+              <button class="weight-btn" data-side="right" data-grams="20" type="button">
+                +20g
+              </button>
+              <button class="weight-btn is-brass" data-side="right" data-grams="50" type="button">
+                +50g
+              </button>
+            </div>
+          </div>
+
+          <div class="scale-presets-row">
+            <div id="scale-preset-pills" class="scale-preset-pills"></div>
+            <button id="btn-scale-guides" class="sim-toggle" type="button">Thước & Mô-men</button>
+          </div>
+        </div>
+
+        <div id="irrig-dock-group" class="irrig-dock-panel" hidden>
+          <div class="irrig-status-row">
+            <label class="irrig-moisture-control" for="irrig-moisture-slider">
+              <span>Độ ẩm đất:</span>
+              <input
+                id="irrig-moisture-slider"
+                class="irrig-slider"
+                type="range"
+                min="0"
+                max="100"
+                value="30"
+                step="1"
+              />
+              <output id="irrig-moisture-value" for="irrig-moisture-slider">30%</output>
+            </label>
+
+            <div id="irrig-status-pill" class="irrig-status-pill is-watering">
+              Đất khô → Đang bơm tưới
+            </div>
+
+            <div class="irrig-tank-control">
+              <span>Bình nước: <strong id="irrig-water-value">84%</strong></span>
+              <button id="btn-irrig-refill" class="weight-btn" type="button">+ Châm nước</button>
+            </div>
+          </div>
+
+          <div class="irrig-controls-row">
+            <button id="btn-irrig-dry" class="scale-preset-btn" type="button">Đất khô (20%)</button>
+            <button id="btn-irrig-moist" class="scale-preset-btn" type="button">Đất ẩm (75%)</button>
+            <button id="btn-irrig-auto" class="sim-toggle is-on" type="button">Tự động</button>
+            <button id="btn-irrig-manual" class="sim-toggle" type="button">Bơm tay</button>
+            <button id="btn-irrig-power" class="sim-toggle is-on" type="button">Nguồn điện</button>
+            <button id="btn-irrig-guides" class="sim-toggle" type="button">Sơ đồ luồng</button>
+          </div>
+        </div>
+
+        <div id="hall-dock-group" class="hall-dock-panel" hidden>
+          <div class="hall-tour-hint">
+            Kéo xoay · Chuột phải / WASD di chuyển · Nhấn vào mô hình để xem cận cảnh
+          </div>
+          <div class="hall-actions-row">
+            <button id="btn-hall-explode" class="sim-toggle" type="button">Tách lớp cả 3</button>
+            <button id="btn-hall-assemble" class="sim-action" type="button">Lắp ráp cả 3</button>
+            <button class="scale-preset-btn" data-hall-focus="ecosystem" type="button">
+              Xem: Hệ sinh thái
+            </button>
+            <button class="scale-preset-btn" data-hall-focus="scale" type="button">
+              Xem: Thang đo
+            </button>
+            <button class="scale-preset-btn" data-hall-focus="irrigation" type="button">
+              Xem: Tưới cây
+            </button>
+          </div>
+        </div>
+
+        <div class="dock-divider" aria-hidden="true"></div>
+        <div class="dock-group dock-shared">
+          <button id="btn-rotate" class="sim-toggle" type="button">Xoay tự động</button>
+          <button id="btn-reset" class="sim-action" type="button">Đặt lại góc nhìn</button>
+          <button id="btn-open-stem" class="stem-guide-btn" type="button">
+            Hồ sơ STEM và Trắc nghiệm
+          </button>
+        </div>
+      </footer>
+
+      <button id="btn-exit-presentation" class="exit-presentation-btn" type="button" hidden>
+        Hiện bảng điều khiển
+      </button>
+
+      <div id="stem-modal" class="modal-backdrop" role="dialog" aria-modal="true" hidden>
+        <div class="modal-card">
+          <div class="modal-header">
+            <div>
+              <h2 id="modal-title" class="modal-title">Hồ sơ bài học STEM: Hệ sinh thái thu nhỏ</h2>
+              <p id="modal-subtitle" class="modal-subtitle">
+                Tổng hợp kiến thức Tự nhiên và Xã hội, Khoa học, Công nghệ, Toán học và câu hỏi
+                khám phá
+              </p>
+            </div>
+            <button id="btn-close-modal" class="modal-close-btn" type="button" aria-label="Đóng">
+              Đóng
+            </button>
+          </div>
+
+          <div class="modal-tabs" role="tablist">
+            <button class="modal-tab is-active" data-tab="subjects" type="button" role="tab">
+              Kiến thức tích hợp
+            </button>
+            <button class="modal-tab" data-tab="materials" type="button" role="tab">
+              Vật liệu chế tạo
+            </button>
+            <button class="modal-tab" data-tab="quiz" type="button" role="tab">
+              Trắc nghiệm khám phá
+            </button>
+          </div>
+
+          <div id="modal-tab-content" class="modal-body"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

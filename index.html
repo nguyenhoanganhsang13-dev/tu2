@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đề 16 — Mạng lưới Cơ hội Giáo dục STEM Tiểu học</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="home-view" class="home-view"></div>
+
+    <div id="assignment-view" class="assignment-view" hidden>
+      <a class="skip-link" href="#main-workbench">Chuyển thẳng tới nội dung chính</a>
+
+      <header class="classroom-topbar">
+        <div class="container topbar-inner">
+          <a href="#top-hero" class="brand-lockup">
+            <span class="brand-badge" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+                <rect x="2" y="2" width="28" height="28" rx="8" fill="#17855E" />
+                <circle cx="11" cy="12" r="3" fill="#FDE68A" />
+                <circle cx="21.5" cy="10.5" r="2.6" fill="#93C5FD" />
+                <circle cx="17" cy="21.5" r="3.2" fill="#FDBA74" />
+                <path
+                  d="M13.5 13.4L19.4 11.4M12.2 14.7L15.4 19M18.6 18.8L20.8 13"
+                  stroke="#FFFFFF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong>Sổ tay STEM Tiểu học — Đề 16</strong>
+              <small>CT GDPT 2018 (TT 32/2018) &amp; Công văn 909</small>
+            </span>
+          </a>
+
+          <nav class="topbar-nav" aria-label="Điều hướng phần nội dung">
+            <a class="nav-pill is-active" href="#sec-network">Mạng lưới</a>
+            <a class="nav-pill" href="#sec-analysis">Biểu đồ &amp; Ma trận</a>
+            <a class="nav-pill" href="#sec-themes">3 Chủ đề &amp; 3D</a>
+            <a class="nav-pill" href="#sec-evidence">Bảng minh chứng</a>
+            <a class="nav-pill" href="#sec-academic">Phương pháp &amp; Bảo vệ</a>
+          </nav>
+
+          <div class="topbar-actions">
+            <button id="btn-back-home" class="btn-secondary btn-sm" type="button">
+              Về trang chủ UED
+            </button>
+            <button id="btn-open-3d-hub" class="btn-amber" type="button">
+              Mở xưởng 3D
+            </button>
+          </div>
+        </div>
+      </header>
+
+    <main id="main-workbench">
+      <section id="top-hero" class="hero-workbench">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-context-badge">
+              Đề 16 • Phân tích chương trình &amp; Trí tuệ nhân tạo có kiểm chứng
+            </p>
+            <h1>Mạng lưới Cơ hội Giáo dục STEM trong Chương trình Tiểu học</h1>
+            <p class="hero-lead">
+              Hệ thống hóa 30 Yêu cầu cần đạt từ 6 môn học (Toán, TNXH, Khoa học, Công nghệ,
+              Tin học, Mĩ thuật), kiểm định 22 gợi ý kết nối AI theo 3 tiêu chí sư phạm và hình
+              thành 3 chủ đề STEM gắn mô hình 3D trực quan.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="#sec-network">Khám phá mạng lưới cơ hội</a>
+              <button id="btn-download-full-json" class="btn-secondary" type="button">
+                Tải hồ sơ dữ liệu (JSON)
+              </button>
+            </div>
+          </div>
+
+          <aside class="hero-summary-card" aria-label="Tóm tắt quy trình 6 nhiệm vụ">
+            <h2>Bản đồ 6 nhiệm vụ thực hành</h2>
+            <ol class="mini-task-list">
+              <li><span>31</span> Trích xuất 30 YCCĐ từ 6 môn (Lớp 1–5)</li>
+              <li><span>32</span> Định nghĩa 3 tiêu chí: Thực tiễn, Liên môn, EDP</li>
+              <li><span>33</span> Kiểm chứng AI: giữ 16 kết nối, loại 6 kết nối lỗi</li>
+              <li><span>34</span> Lập ma trận 6×5 &amp; đồ thị mạng lưới cơ hội</li>
+              <li><span>35</span> Thiết kế Dashboard lọc môn, lớp, chủ đề</li>
+              <li><span>36</span> Đề xuất 3 chủ đề STEM kèm sản phẩm 3D</li>
+            </ol>
+          </aside>
+        </div>
+      </section>
+
+      <section class="filter-workbench" aria-label="Bộ lọc đa chiều toàn bảng">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="filter-subjects" role="group" aria-label="Lọc theo môn học">
+              <button class="subject-chip is-active" data-subject="all" type="button">
+                Tất cả môn (6)
+              </button>
+              <button
+                class="subject-chip"
+                data-subject="toan"
+                type="button"
+                style="--chip-color: #2563eb; --chip-tint: #eff6ff"
+              >
+                <i class="dot"></i> Toán
+              </button>
+              <button
+                class="subject-chip"
+                data-subject="tnxh"
+                type="button"
+                style="--chip-color: #16a34a; --chip-tint: #f0fdf4"
+              >
+                <i class="dot"></i> TNXH
+              </button>
+              <button
+                class="subject-chip"
+                data-subject="khoahoc"
+                type="button"
+                style="--chip-color: #0d9488; --chip-tint: #f0fdfa"
+              >
+                <i class="dot"></i> Khoa học
+              </button>
+              <button
+                class="subject-chip"
+                data-subject="congnghe"
+                type="button"
+                style="--chip-color: #ea580c; --chip-tint: #fff7ed"
+              >
+                <i class="dot"></i> Công nghệ
+              </button>
+              <button
+                class="subject-chip"
+                data-subject="tinhoc"
+                type="button"
+                style="--chip-color: #7c3aed; --chip-tint: #f5f3ff"
+              >
+                <i class="dot"></i> Tin học
+              </button>
+              <button
+                class="subject-chip"
+                data-subject="mithuat"
+                type="button"
+                style="--chip-color: #db2777; --chip-tint: #fdf2f8"
+              >
+                <i class="dot"></i> Mĩ thuật
+              </button>
+            </div>
+
+            <div class="filter-controls-row">
+              <label class="control-field">
+                <span>Khối lớp</span>
+                <select id="filter-grade">
+                  <option value="all">Tất cả (Lớp 1–5)</option>
+                  <option value="1">Lớp 1</option>
+                  <option value="2">Lớp 2</option>
+                  <option value="3">Lớp 3</option>
+                  <option value="4">Lớp 4</option>
+                  <option value="5">Lớp 5</option>
+                </select>
+              </label>
+
+              <label class="control-field">
+                <span>Chủ đề STEM</span>
+                <select id="filter-theme">
+                  <option value="all">Tất cả chủ đề</option>
+                  <option value="STEM-01">Chủ đề 1: Hệ sinh thái thu nhỏ</option>
+                  <option value="STEM-02">Chủ đề 2: Cân thăng bằng</option>
+                  <option value="STEM-03">Chủ đề 3: Tưới cây tự động</option>
+                  <option value="unassigned">Nút nền tảng / Đối chứng</option>
+                </select>
+              </label>
+
+              <label class="control-field">
+                <span>Kiểm chứng AI</span>
+                <select id="filter-status">
+                  <option value="all">Cả Đạt chuẩn &amp; Bị loại</option>
+                  <option value="verified">Chỉ kết nối Đạt chuẩn</option>
+                  <option value="rejected">Chỉ kết nối Bị loại</option>
+                </select>
+              </label>
+
+              <label class="control-field control-search">
+                <span>Tìm mã hoặc từ khóa</span>
+                <input
+                  id="filter-search"
+                  type="search"
+                  placeholder="Ví dụ: KH-L4-01, độ ẩm, 220V..."
+                />
+              </label>
+
+              <button id="btn-reset-filters" class="btn-reset" type="button">
+                Đặt lại lọc
+              </button>
+            </div>
+
+            <p id="filter-status-text" class="filter-status-text" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="kpi-section" aria-label="4 chỉ số tổng quan">
+        <div class="container">
+          <div id="kpi-grid" class="kpi-grid"></div>
+        </div>
+      </section>
+
+      <section id="sec-network" class="workbench-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <h2>Mạng lưới Cơ hội STEM &amp; Thanh tra Minh chứng</h2>
+              <p>
+                Bấm vào bất kỳ nút YCCĐ hoặc đường nối nào trên sơ đồ để xem tài liệu gốc Thông
+                tư 32/2018, điểm đánh giá 3 tiêu chí và lý do giữ hoặc loại kết nối AI.
+              </p>
+            </div>
+          </div>
+
+          <div class="network-workbench-grid">
+            <div class="network-stage-card">
+              <div class="network-toolbar">
+                <label class="toggle-rejected">
+                  <input id="chk-show-rejected" type="checkbox" checked />
+                  <span>Hiện đường nối bị loại (nét đứt đỏ)</span>
+                </label>
+                <div class="zoom-group" role="group" aria-label="Thu phóng mạng lưới">
+                  <button id="btn-zoom-out" class="zoom-btn" type="button" title="Thu nhỏ">
+                    −
+                  </button>
+                  <span id="zoom-percent" class="zoom-readout">100%</span>
+                  <button id="btn-zoom-in" class="zoom-btn" type="button" title="Phóng to">
+                    +
+                  </button>
+                  <button id="btn-zoom-reset" class="zoom-btn zoom-reset" type="button">
+                    Khớp khung
+                  </button>
+                </div>
+              </div>
+
+              <div id="network-canvas-host" class="network-canvas-host"></div>
+
+              <div class="network-legend">
+                <span><i class="legend-line is-verified"></i> Kết nối đạt chuẩn (16)</span>
+                <span><i class="legend-line is-rejected"></i> Kết nối AI bị loại (6)</span>
+                <span><i class="legend-halo"></i> 3 cụm chủ đề STEM tích hợp</span>
+              </div>
+            </div>
+
+            <aside
+              id="evidence-inspector"
+              class="inspector-card"
+              aria-label="Thanh tra minh chứng chi tiết"
+            ></aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-analysis" class="workbench-section section-tinted">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <h2>Phân tích Đa chiều &amp; Ma trận Môn – Lớp – Chủ đề</h2>
+              <p>
+                Hai biểu đồ phân tích định lượng kết hợp ma trận 6 môn × 5 lớp phản ánh đúng
+                cấu trúc môn học bắt buộc theo Thông tư 32/2018/TT-BGDĐT.
+              </p>
+            </div>
+          </div>
+
+          <div class="charts-grid">
+            <article class="chart-card">
+              <header class="card-head">
+                <h3>Biểu đồ 1: Mật độ YCCĐ &amp; Kết nối theo 6 môn học</h3>
+                <p>Số lượng YCCĐ nguồn và tần suất tham gia liên kết Đạt / Loại</p>
+              </header>
+              <div id="chart-subjects" class="chart-host"></div>
+            </article>
+
+            <article class="chart-card">
+              <header class="card-head">
+                <h3>Biểu đồ 2: Đối chiếu 3 tiêu chí STEM (Đạt chuẩn vs Bị loại)</h3>
+                <p>Điểm trung bình trên thang 0–2 và tỉ lệ đạt mức tối đa (2/2)</p>
+              </header>
+              <div id="chart-criteria" class="chart-host"></div>
+            </article>
+          </div>
+
+          <article class="matrix-card">
+            <header class="card-head matrix-head">
+              <div>
+                <h3>Ma trận Môn – Lớp – Chủ đề STEM (CT GDPT 2018)</h3>
+                <p>
+                  Bấm vào một ô đang dạy để lọc nhanh toàn Dashboard theo Môn và Lớp tương ứng
+                  (ô gạch chéo là khối lớp chưa dạy môn đó theo quy định Bộ GD&amp;ĐT).
+                </p>
+              </div>
+              <span class="matrix-tip">Bấm lại ô đang chọn để bỏ lọc</span>
+            </header>
+            <div id="curriculum-matrix" class="matrix-scroll"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="sec-themes" class="workbench-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <h2>3 Chủ đề STEM Tiểu học Đề xuất &amp; Mô hình 3D Trực quan</h2>
+              <p>
+                Ba cụm kết nối có mật độ liên môn và điểm tiêu chí cao nhất được phát triển thành
+                kế hoạch bài dạy STEM 5 bước EDP, gắn trực tiếp với 3 sản phẩm mô hình 3D.
+              </p>
+            </div>
+          </div>
+
+          <div id="themes-grid" class="themes-grid"></div>
+        </div>
+      </section>
+
+      <section id="sec-evidence" class="workbench-section section-tinted">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <h2>Bảng Truy xuất Dữ liệu Mã định danh &amp; Minh chứng Nguồn</h2>
+              <p>
+                Tra cứu từng mã YCCĐ nguồn và từng quyết định kiểm duyệt kết nối AI; xuất trực
+                tiếp sang CSV (Excel) hoặc JSON để nộp kèm báo cáo.
+              </p>
+            </div>
+          </div>
+
+          <div id="evidence-table-host" class="table-card"></div>
+        </div>
+      </section>
+
+      <section id="sec-academic" class="workbench-section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <h2>Hồ sơ Học thuật: Phương pháp, Nhật ký Prompt AI &amp; Câu hỏi Bảo vệ</h2>
+              <p>
+                Tổng hợp căn cứ sư phạm (CV 909), nhật ký 6 phiên đối thoại AI có kiểm chứng và
+                công cụ kiểm định điều kiện hình thành nhiệm vụ STEM.
+              </p>
+            </div>
+          </div>
+
+          <div id="academic-hub" class="academic-card"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="classroom-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Đề 16 — Mạng lưới Cơ hội Giáo dục STEM Tiểu học</strong>
+          <p>
+            Dữ liệu chuẩn hóa theo Thông tư 32/2018/TT-BGDĐT &amp; Công văn 909/BGDĐT-GDTH. Tích
+            hợp trực quan cùng Phòng triển lãm 3 mô hình 3D STEM.
+          </p>
+        </div>
+          <div class="footer-links">
+            <a href="./gallery3d/index.html#toan-phong" target="_blank" rel="noopener">
+              Mở toàn bộ phòng triển lãm 3D ở tab mới
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Modal chi tiết Kế hoạch bài dạy 5 bước EDP & Rubric -->
+    <dialog id="theme-dossier-modal" class="stem-dialog" aria-labelledby="dossier-modal-title">
+      <div class="dialog-shell">
+        <header class="dialog-head">
+          <div>
+            <span id="dossier-modal-badge" class="dialog-badge"></span>
+            <h2 id="dossier-modal-title"></h2>
+          </div>
+          <button id="btn-close-dossier" class="dialog-close" type="button" aria-label="Đóng">
+            Đóng
+          </button>
+        </header>
+        <div id="dossier-modal-body" class="dialog-body"></div>
+      </div>
+    </dialog>
+
+    <!-- Modal xem Mô hình 3D tương tác -->
+    <dialog id="gallery-3d-modal" class="stem-dialog dialog-3d" aria-labelledby="gallery3d-title">
+      <div class="dialog-shell">
+        <header class="dialog-head dialog-3d-head">
+          <div>
+            <span class="dialog-badge">Phòng triển lãm mô hình 3D tương tác</span>
+            <h2 id="gallery3d-title">Mô hình STEM 3D</h2>
+          </div>
+          <div class="dialog-3d-switcher" role="group" aria-label="Chọn mô hình 3D">
+            <button class="switch-3d-btn" data-hash="#he-sinh-thai" type="button">
+              1. Hệ sinh thái
+            </button>
+            <button class="switch-3d-btn" data-hash="#thang-do" type="button">
+              2. Cân thăng bằng
+            </button>
+            <button class="switch-3d-btn" data-hash="#tuoi-cay" type="button">
+              3. Tưới cây tự động
+            </button>
+            <a
+              id="gallery3d-newtab-link"
+              class="btn-secondary btn-sm"
+              href="./gallery3d/index.html#he-sinh-thai"
+              target="_blank"
+              rel="noopener"
+            >
+              Mở tab riêng
+            </a>
+            <button id="btn-close-3d" class="dialog-close" type="button" aria-label="Đóng">
+              Đóng
+            </button>
+          </div>
+        </header>
+        <div class="dialog-3d-frame-wrap">
+          <iframe
+            id="gallery3d-iframe"
+            title="Không gian trình diễn mô hình STEM 3D"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
