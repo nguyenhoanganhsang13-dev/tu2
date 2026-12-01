@@ -2537,3 +2537,6 @@ body,
   font-size: 0.93rem;
   color: #2c4a5e;
 }
+.ued-panel-center .ued-stem-graphic-slide {
+  filter: brightness(1.2) saturate(1.12);
+}

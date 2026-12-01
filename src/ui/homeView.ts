@@ -59,28 +59,50 @@ function renderStemGraphicPanel(isCenter: boolean): string {
       <svg viewBox="0 0 420 220" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true">
         <defs>
           <linearGradient id="uedSlideGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#12477D" />
-            <stop offset="100%" stop-color="#1C7293" />
+            <stop offset="0%" stop-color="#0d2a4a" />
+            <stop offset="100%" stop-color="#17855e" />
           </linearGradient>
         </defs>
         <rect width="420" height="220" fill="url(#uedSlideGrad)" />
-        <g stroke="rgba(255,255,255,0.38)" stroke-width="2.2" fill="none">
-          <path d="M90 78 Q150 42 210 72" />
-          <path d="M210 72 Q270 46 330 82" />
-          <path d="M90 78 Q150 132 210 136" />
-          <path d="M210 136 Q280 130 330 82" />
-          <path d="M210 72 L210 136" />
+        <g stroke="rgba(255,255,255,0.6)" stroke-width="2" fill="none" stroke-dasharray="7 5">
+          <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.4s" repeatCount="indefinite" />
+          <path d="M210 98 L70 98" /><path d="M70 98 Q115 80 140 58" stroke-opacity="0.45" /><path d="M210 98 L140 58" /><path d="M140 58 Q210 62 280 58" stroke-opacity="0.45" /><path d="M210 98 L280 58" /><path d="M280 58 Q304 80 350 98" stroke-opacity="0.45" /><path d="M210 98 L350 98" /><path d="M350 98 Q304 116 280 138" stroke-opacity="0.45" /><path d="M210 98 L280 138" /><path d="M280 138 Q210 134 140 138" stroke-opacity="0.45" /><path d="M210 98 L140 138" /><path d="M140 138 Q116 116 70 98" stroke-opacity="0.45" />
         </g>
-        <circle cx="90" cy="78" r="24" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5" />
-        <text x="90" y="82" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700">Toán</text>
-        <circle cx="210" cy="72" r="28" fill="#16A34A" stroke="#FFFFFF" stroke-width="2.5" />
-        <text x="210" y="76" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">Khoa học</text>
-        <circle cx="330" cy="82" r="28" fill="#EA580C" stroke="#FFFFFF" stroke-width="2.5" />
-        <text x="330" y="86" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="700">Công nghệ</text>
-        <circle cx="210" cy="136" r="25" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2.5" />
-        <text x="210" y="140" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">Tin học</text>
+        <circle cx="210" cy="98" r="26" fill="#FFFFFF"><animate attributeName="r" values="26;29;26" dur="2.4s" repeatCount="indefinite" /></circle>
+        <text x="210" y="102" text-anchor="middle" fill="#0d2a4a" font-size="12" font-weight="800">STEM</text>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-0.0s" repeatCount="indefinite" />
+          <circle cx="70" cy="98" r="22" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-0.0s" repeatCount="indefinite" /></circle>
+          <text x="70" y="101.5" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">Toán</text>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-0.45s" repeatCount="indefinite" />
+          <circle cx="140" cy="58" r="22" fill="#16A34A" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-0.45s" repeatCount="indefinite" /></circle>
+          <text x="140" y="61.7" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">TNXH</text>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-0.9s" repeatCount="indefinite" />
+          <circle cx="280" cy="58" r="22" fill="#0D9488" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-0.9s" repeatCount="indefinite" /></circle>
+          <text x="280" y="61.7" text-anchor="middle" fill="#FFFFFF" font-size="7.5" font-weight="700">Khoa học</text>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-1.35s" repeatCount="indefinite" />
+          <circle cx="350" cy="98" r="22" fill="#EA580C" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-1.35s" repeatCount="indefinite" /></circle>
+          <text x="350" y="101.5" text-anchor="middle" fill="#FFFFFF" font-size="7" font-weight="700">Công nghệ</text>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-1.8s" repeatCount="indefinite" />
+          <circle cx="280" cy="138" r="22" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-1.8s" repeatCount="indefinite" /></circle>
+          <text x="280" y="141.3" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="700">Tin học</text>
+        </g>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-2.25s" repeatCount="indefinite" />
+          <circle cx="140" cy="138" r="22" fill="#DB2777" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-2.25s" repeatCount="indefinite" /></circle>
+          <text x="140" y="141.3" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="700">Mĩ thuật</text>
+        </g>
         <text x="210" y="26" text-anchor="middle" fill="#FDE68A" font-size="12" font-weight="700">
           ĐỀ 16 • MẠNG LƯỚI CƠ HỘI STEM TIỂU HỌC
+          <animate attributeName="opacity" values="1;.55;1" dur="3s" repeatCount="indefinite" />
         </text>
       </svg>
     </div>
@@ -291,7 +313,7 @@ export function renderHomeView(params: {
   `;
 
   const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-  container.querySelectorAll<SVGSVGElement>('.ued-anim-slide svg').forEach((svg) => {
+  container.querySelectorAll<SVGSVGElement>('.ued-anim-slide svg, .ued-stem-graphic-slide svg').forEach((svg) => {
     const isSide = svg.closest('.ued-panel-side') !== null;
     if (reduceMotion || isSide) svg.pauseAnimations();
   });
