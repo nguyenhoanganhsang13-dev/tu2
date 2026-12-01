@@ -172,7 +172,7 @@ function renderKpis(): void {
 
   els.kpiGrid.innerHTML = `
     <article class="kpi-card" style="--kpi-accent: #2563EB;">
-      <p class="kpi-label">YCCĐ trích xuất theo bộ lọc</p>
+      <p class="kpi-label">YCCĐ chọn lọc (theo bộ lọc)</p>
       <p class="kpi-value">${kpi.yccdCount} <span style="font-size:1rem; font-weight:600; color:var(--ink-muted);">/ ${kpi.totalYccdCount} mã</span></p>
       <p class="kpi-sub">Phủ ${kpi.subjectCount} môn học CT GDPT 2018 (TT 32/2018)</p>
     </article>
@@ -233,7 +233,7 @@ function syncFilterControls(): void {
 
   els.filterStatusText.innerHTML =
     parts.length === 0
-      ? 'Đang hiển thị toàn bộ <b>30 YCCĐ</b> (6 môn, Lớp 1–5) và <b>22 kết nối</b> kiểm chứng.'
+      ? 'Đang hiển thị toàn bộ <b>30 YCCĐ chọn lọc</b> (6 môn, Lớp 1–5) và <b>22 kết nối</b> kiểm chứng.'
       : `Đang lọc theo: <b>${escapeHtml(parts.join(' • '))}</b>`;
 }
 

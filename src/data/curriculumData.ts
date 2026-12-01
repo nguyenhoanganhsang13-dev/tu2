@@ -75,7 +75,7 @@ export const SUBJECT_ORDER: ReadonlyArray<SubjectId> = [
 ];
 
 /**
- * 30 Yêu cầu cần đạt (YCCĐ) trích xuất từ 6 môn học cấp Tiểu học (CT GDPT 2018).
+ * 30 Yêu cầu cần đạt (YCCĐ) chọn lọc, trích xuất từ 6 môn học cấp Tiểu học (CT GDPT 2018).
  * Tọa độ (pos.x, pos.y) được bố trí trong khung SVG 980 × 560 theo 3 cụm chủ đề STEM
  * và dải nền tảng dưới cùng, bảo đảm không chồng lấn nhãn.
  */

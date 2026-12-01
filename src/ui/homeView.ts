@@ -46,8 +46,8 @@ export const UED_CAROUSEL_SLIDES: ReadonlyArray<UedCarouselSlide> = [
     id: 'slide-globe',
     kind: 'animated',
     svg: networkSvg,
-    alt: 'Mạng lưới 30 yêu cầu cần đạt của 6 môn học Tiểu học',
-    caption: 'Đề 16: Mạng lưới Cơ hội Giáo dục STEM từ 30 YCCĐ cấp Tiểu học',
+    alt: 'Mạng lưới 30 yêu cầu cần đạt chọn lọc của 6 môn học Tiểu học',
+    caption: 'Đề 16: Mạng lưới Cơ hội Giáo dục STEM từ 30 YCCĐ chọn lọc cấp Tiểu học',
     ctaLabel: 'Mở Mạng lưới Cơ hội STEM',
     targetSection: 'sec-network',
   },
@@ -208,7 +208,7 @@ export function renderHomeView(params: {
             </span>
             <h1>Mạng lưới Cơ hội Giáo dục STEM trong Chương trình Tiểu học</h1>
             <p class="ued-spotlight-desc">
-              Từ <b>30 yêu cầu cần đạt</b> của <b>6 môn học</b> Tiểu học, bài làm tìm ra
+              Từ <b>30 yêu cầu cần đạt được chọn lọc</b> trong chương trình <b>6 môn học</b> Tiểu học, bài làm tìm ra
               <b>16 cách kết nối</b> các môn với nhau và xây dựng <b>3 bài học STEM</b>, mỗi bài
               có một mô hình 3D để xem trực tiếp.
             </p>

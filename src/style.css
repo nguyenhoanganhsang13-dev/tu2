@@ -2528,3 +2528,12 @@ body,
 .ued-panel-center .ued-anim-slide {
   filter: brightness(1.2) saturate(1.12);
 }
+.hero-note {
+  margin: 12px 0 4px;
+  padding: 12px 14px;
+  border-left: 4px solid #17855e;
+  background: #eef7f3;
+  border-radius: 10px;
+  font-size: 0.93rem;
+  color: #2c4a5e;
+}

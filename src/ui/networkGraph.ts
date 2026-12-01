@@ -293,7 +293,7 @@ export function renderNetworkGraph(params: NetworkRenderParams): void {
       viewBox="0 0 980 560"
       style="${svgSizeStyle}"
       role="img"
-      aria-label="Sơ đồ mạng lưới 30 YCCĐ và 22 kết nối STEM Tiểu học"
+      aria-label="Sơ đồ mạng lưới 30 YCCĐ chọn lọc và 22 kết nối STEM Tiểu học"
     >
       ${halosMarkup}
       ${foundationBand}
