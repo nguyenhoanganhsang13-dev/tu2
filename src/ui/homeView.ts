@@ -139,8 +139,8 @@ export function renderHomeView(params: {
             height="44"
           />
           <span class="ued-brand-lines">
-            <span class="ued-brand-parent">ĐẠI HỌC ĐÀ NẴNG</span>
-            <span class="ued-brand-school">TRƯỜNG ĐẠI HỌC SƯ PHẠM</span>
+            <span class="ued-brand-school">NGUYỄN HOÀNG ÁNH SÁNG</span>
+            <span class="ued-brand-parent">Lớp 23STC · MSV: 3220223051</span>
           </span>
         </a>
       </div>
