@@ -40,7 +40,7 @@ export const UED_CAROUSEL_SLIDES: ReadonlyArray<UedCarouselSlide> = [
     kind: 'animated',
     svg: classroomSvg,
     alt: 'Học sinh Tiểu học trải nghiệm STEM: quan sát, đo đạc và lắp ráp mô hình',
-    caption: 'Học sinh Tiểu học trải nghiệm STEM',
+    caption: 'Học sinh Tiểu học trải nghiệm STEM: quan sát, đo đạc, lắp ráp và thử nghiệm',
     ctaLabel: 'Vào Dashboard Phân tích Đề 16',
     targetSection: 'sec-analysis',
   },
