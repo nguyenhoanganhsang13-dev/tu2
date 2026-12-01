@@ -37,7 +37,7 @@ export const UED_CAROUSEL_SLIDES: ReadonlyArray<UedCarouselSlide> = [
   {
     id: 'slide-stem-preview',
     kind: 'stem-graphic',
-    alt: 'Đồ họa mạng lưới cơ hội STEM 6 môn Tiểu học',
+    alt: 'Đồ họa kiểm chứng 22 gợi ý kết nối của AI: 16 đạt chuẩn, 6 bị loại',
     caption: 'Kiểm chứng 22 gợi ý AI theo Bộ 3 tiêu chí STEM & Thông tư 32/2018',
     ctaLabel: 'Vào Dashboard Phân tích Đề 16',
     targetSection: 'sec-analysis',
@@ -64,46 +64,36 @@ function renderStemGraphicPanel(isCenter: boolean): string {
           </linearGradient>
         </defs>
         <rect width="420" height="220" fill="url(#uedSlideGrad)" />
-        <g stroke="rgba(255,255,255,0.6)" stroke-width="2" fill="none" stroke-dasharray="7 5">
-          <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.4s" repeatCount="indefinite" />
-          <path d="M210 98 L70 98" /><path d="M70 98 Q115 80 140 58" stroke-opacity="0.45" /><path d="M210 98 L140 58" /><path d="M140 58 Q210 62 280 58" stroke-opacity="0.45" /><path d="M210 98 L280 58" /><path d="M280 58 Q304 80 350 98" stroke-opacity="0.45" /><path d="M210 98 L350 98" /><path d="M350 98 Q304 116 280 138" stroke-opacity="0.45" /><path d="M210 98 L280 138" /><path d="M280 138 Q210 134 140 138" stroke-opacity="0.45" /><path d="M210 98 L140 138" /><path d="M140 138 Q116 116 70 98" stroke-opacity="0.45" />
-        </g>
-        <circle cx="210" cy="98" r="26" fill="#FFFFFF"><animate attributeName="r" values="26;29;26" dur="2.4s" repeatCount="indefinite" /></circle>
-        <text x="210" y="102" text-anchor="middle" fill="#0d2a4a" font-size="12" font-weight="800">STEM</text>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-0.0s" repeatCount="indefinite" />
-          <circle cx="70" cy="98" r="22" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-0.0s" repeatCount="indefinite" /></circle>
-          <text x="70" y="101.5" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">Toán</text>
+        <g transform="translate(210 90) scale(0.78) translate(-210 -90)">
+        <text x="210" y="26" text-anchor="middle" fill="#FDE68A" font-size="13" font-weight="700">KIỂM CHỨNG 22 GỢI Ý KẾT NỐI CỦA AI</text>
+        <g fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="2" stroke-dasharray="4 4">
+          <path d="M70 92 C120 92 150 92 210 92 C260 92 290 62 345 62" /><path d="M70 92 C120 92 150 92 210 92 C260 92 290 128 345 128" />
+          <animate attributeName="stroke-dashoffset" values="0;-16" dur="1s" repeatCount="indefinite" />
         </g>
         <g>
-          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-0.45s" repeatCount="indefinite" />
-          <circle cx="140" cy="58" r="22" fill="#16A34A" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-0.45s" repeatCount="indefinite" /></circle>
-          <text x="140" y="61.7" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">TNXH</text>
+          <rect x="28" y="66" width="64" height="52" rx="10" fill="#FFFFFF" />
+          <text x="60" y="90" text-anchor="middle" fill="#0d2a4a" font-size="18" font-weight="800">22</text>
+          <text x="60" y="106" text-anchor="middle" fill="#11506a" font-size="8" font-weight="700">gợi ý AI</text>
         </g>
         <g>
-          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-0.9s" repeatCount="indefinite" />
-          <circle cx="280" cy="58" r="22" fill="#0D9488" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-0.9s" repeatCount="indefinite" /></circle>
-          <text x="280" y="61.7" text-anchor="middle" fill="#FFFFFF" font-size="7.5" font-weight="700">Khoa học</text>
+          <path d="M172 60 h76 l-22 32 v18 h-32 v-18 z" fill="rgba(255,255,255,0.92)" />
+          <text x="210" y="80" text-anchor="middle" fill="#0d2a4a" font-size="7.5" font-weight="800">3 TIÊU CHÍ</text>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2s" repeatCount="indefinite" />
+        </g>
+        <g><rect x="123" y="116" width="54" height="16" rx="8" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.45)" /><text x="150" y="127" text-anchor="middle" fill="#FFFFFF" font-size="7" font-weight="700">C1 Thực tiễn</text><animate attributeName="opacity" values="0.55;1;0.55" dur="1.8s" begin="-0.0s" repeatCount="indefinite" /></g><g><rect x="183" y="116" width="54" height="16" rx="8" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.45)" /><text x="210" y="127" text-anchor="middle" fill="#FFFFFF" font-size="7" font-weight="700">C2 Liên môn</text><animate attributeName="opacity" values="0.55;1;0.55" dur="1.8s" begin="-0.6s" repeatCount="indefinite" /></g><g><rect x="243" y="116" width="54" height="16" rx="8" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.45)" /><text x="270" y="127" text-anchor="middle" fill="#FFFFFF" font-size="7" font-weight="700">C3 Kĩ thuật</text><animate attributeName="opacity" values="0.55;1;0.55" dur="1.8s" begin="-1.2s" repeatCount="indefinite" /></g>
+        <circle r="5" fill="#4ade80" stroke="#fff" stroke-width="1.2"><animateMotion dur="4s" begin="-0.0s" repeatCount="indefinite" path="M70 92 C120 92 150 92 210 92 C260 92 290 62 345 62" /><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4s" begin="-0.0s" repeatCount="indefinite" /></circle><circle r="5" fill="#4ade80" stroke="#fff" stroke-width="1.2"><animateMotion dur="4s" begin="-0.5s" repeatCount="indefinite" path="M70 92 C120 92 150 92 210 92 C260 92 290 62 345 62" /><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4s" begin="-0.5s" repeatCount="indefinite" /></circle><circle r="5" fill="#4ade80" stroke="#fff" stroke-width="1.2"><animateMotion dur="4s" begin="-1.0s" repeatCount="indefinite" path="M70 92 C120 92 150 92 210 92 C260 92 290 62 345 62" /><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4s" begin="-1.0s" repeatCount="indefinite" /></circle><circle r="5" fill="#f87171" stroke="#fff" stroke-width="1.2"><animateMotion dur="4s" begin="-1.5s" repeatCount="indefinite" path="M70 92 C120 92 150 92 210 92 C260 92 290 128 345 128" /><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4s" begin="-1.5s" repeatCount="indefinite" /></circle><circle r="5" fill="#4ade80" stroke="#fff" stroke-width="1.2"><animateMotion dur="4s" begin="-2.0s" repeatCount="indefinite" path="M70 92 C120 92 150 92 210 92 C260 92 290 62 345 62" /><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4s" begin="-2.0s" repeatCount="indefinite" /></circle><circle r="5" fill="#4ade80" stroke="#fff" stroke-width="1.2"><animateMotion dur="4s" begin="-2.5s" repeatCount="indefinite" path="M70 92 C120 92 150 92 210 92 C260 92 290 62 345 62" /><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4s" begin="-2.5s" repeatCount="indefinite" /></circle><circle r="5" fill="#4ade80" stroke="#fff" stroke-width="1.2"><animateMotion dur="4s" begin="-3.0s" repeatCount="indefinite" path="M70 92 C120 92 150 92 210 92 C260 92 290 62 345 62" /><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4s" begin="-3.0s" repeatCount="indefinite" /></circle><circle r="5" fill="#f87171" stroke="#fff" stroke-width="1.2"><animateMotion dur="4s" begin="-3.5s" repeatCount="indefinite" path="M70 92 C120 92 150 92 210 92 C260 92 290 128 345 128" /><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="4s" begin="-3.5s" repeatCount="indefinite" /></circle>
+        <g>
+          <rect x="345" y="44" width="62" height="36" rx="10" fill="#16a34a" stroke="#FFFFFF" stroke-width="2" />
+          <text x="376" y="62" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">16 ✓</text>
+          <text x="376" y="74" text-anchor="middle" fill="#dcfce7" font-size="7" font-weight="700">đạt chuẩn</text>
+          <animate attributeName="opacity" values="0.85;1;0.85" dur="2s" repeatCount="indefinite" />
         </g>
         <g>
-          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-1.35s" repeatCount="indefinite" />
-          <circle cx="350" cy="98" r="22" fill="#EA580C" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-1.35s" repeatCount="indefinite" /></circle>
-          <text x="350" y="101.5" text-anchor="middle" fill="#FFFFFF" font-size="7" font-weight="700">Công nghệ</text>
+          <rect x="345" y="110" width="62" height="36" rx="10" fill="#b91c1c" stroke="#FFFFFF" stroke-width="2" />
+          <text x="376" y="128" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">6 ✗</text>
+          <text x="376" y="140" text-anchor="middle" fill="#fee2e2" font-size="7" font-weight="700">bị loại</text>
         </g>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-1.8s" repeatCount="indefinite" />
-          <circle cx="280" cy="138" r="22" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-1.8s" repeatCount="indefinite" /></circle>
-          <text x="280" y="141.3" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="700">Tin học</text>
         </g>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="-2.25s" repeatCount="indefinite" />
-          <circle cx="140" cy="138" r="22" fill="#DB2777" stroke="#FFFFFF" stroke-width="2.5"><animate attributeName="r" values="22;25;22" dur="2.4s" begin="-2.25s" repeatCount="indefinite" /></circle>
-          <text x="140" y="141.3" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="700">Mĩ thuật</text>
-        </g>
-        <text x="210" y="26" text-anchor="middle" fill="#FDE68A" font-size="12" font-weight="700">
-          ĐỀ 16 • MẠNG LƯỚI CƠ HỘI STEM TIỂU HỌC
-          <animate attributeName="opacity" values="1;.55;1" dur="3s" repeatCount="indefinite" />
-        </text>
       </svg>
     </div>
   `;
