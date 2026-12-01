@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" class="slide-svg">
+  <defs>
+    <linearGradient id="c3bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d2a4a"/><stop offset=".55" stop-color="#11506a"/><stop offset="1" stop-color="#17855e"/></linearGradient>
+  </defs>
+  <rect width="420" height="220" fill="url(#c3bg)"/>
+  <g transform="translate(210 95) scale(0.8) translate(-210 -95)">
+    <!-- board -->
+    <rect x="120" y="8" width="180" height="40" rx="6" fill="#1f4d3a" stroke="#8a5a2b" stroke-width="4"/>
+    <text x="210" y="33" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="800">Học mà chơi · Chơi mà học</text>
+    <!-- desk -->
+    <rect x="60" y="128" width="300" height="10" rx="3" fill="#c08a52"/>
+    <rect x="72" y="138" width="8" height="30" fill="#8a5a2b"/><rect x="340" y="138" width="8" height="30" fill="#8a5a2b"/>
+    <!-- kid 1: magnifier on plant -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="2.2s" repeatCount="indefinite"/>
+      <rect x="82" y="92" width="34" height="36" rx="10" fill="#38bdf8"/>
+      <circle cx="99" cy="80" r="14" fill="#fcd9b6"/><path d="M85 76 q14 -16 28 0" fill="#3b2a1a"/>
+      <circle cx="94" cy="80" r="1.6" fill="#1f2937"/><circle cx="104" cy="80" r="1.6" fill="#1f2937"/><path d="M95 86 q4 3 8 0" stroke="#1f2937" stroke-width="1.4" fill="none"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-8 120 110;8 120 110;-8 120 110" dur="2.6s" repeatCount="indefinite"/>
+      <line x1="116" y1="104" x2="132" y2="112" stroke="#8a5a2b" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="140" cy="112" r="9" fill="rgba(191,230,255,.55)" stroke="#e2e8f0" stroke-width="3"/>
+    </g>
+    <g>
+      <rect x="138" y="116" width="16" height="12" rx="2" fill="#c2410c"/>
+      <path d="M146 116 q-6 -10 -12 -12 M146 116 q4 -12 12 -12" stroke="#22c55e" stroke-width="3" fill="none"/>
+      <animateTransform attributeName="transform" type="scale" values="1 1;1 1.04;1 1" dur="3s" repeatCount="indefinite" additive="sum"/>
+    </g>
+    <!-- kid 2: measuring with ruler -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="2.2s" begin="-0.7s" repeatCount="indefinite"/>
+      <rect x="192" y="92" width="34" height="36" rx="10" fill="#f472b6"/>
+      <circle cx="209" cy="80" r="14" fill="#f2c79f"/><path d="M195 78 q14 -18 28 0 l2 10 h-4 l-2 -8 h-20 l-2 8 h-4z" fill="#1f2937"/>
+      <circle cx="204" cy="80" r="1.6" fill="#1f2937"/><circle cx="214" cy="80" r="1.6" fill="#1f2937"/><path d="M205 86 q4 3 8 0" stroke="#1f2937" stroke-width="1.4" fill="none"/>
+    </g>
+    <g>
+      <rect x="176" y="120" width="66" height="8" rx="1.5" fill="#fde047" stroke="#ca8a04"/>
+      <g stroke="#854d0e" stroke-width="1">
+        <line x1="182" y1="120" x2="182" y2="124"/><line x1="190" y1="120" x2="190" y2="123"/><line x1="198" y1="120" x2="198" y2="124"/><line x1="206" y1="120" x2="206" y2="123"/><line x1="214" y1="120" x2="214" y2="124"/><line x1="222" y1="120" x2="222" y2="123"/><line x1="230" y1="120" x2="230" y2="124"/>
+      </g>
+      <rect x="178" y="108" width="12" height="12" rx="2" fill="#60a5fa">
+        <animate attributeName="x" values="178;224;178" dur="4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <!-- kid 3: building a robot -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="2.2s" begin="-1.4s" repeatCount="indefinite"/>
+      <rect x="300" y="92" width="34" height="36" rx="10" fill="#4ade80"/>
+      <circle cx="317" cy="80" r="14" fill="#e8b48c"/><path d="M303 76 q14 -16 28 0" fill="#7c2d12"/>
+      <circle cx="312" cy="80" r="1.6" fill="#1f2937"/><circle cx="322" cy="80" r="1.6" fill="#1f2937"/><path d="M313 86 q4 3 8 0" stroke="#1f2937" stroke-width="1.4" fill="none"/>
+    </g>
+    <g>
+      <rect x="262" y="104" width="22" height="20" rx="4" fill="#94a3b8" stroke="#e2e8f0" stroke-width="1.5"/>
+      <circle cx="268" cy="112" r="2.5" fill="#22d3ee"><animate attributeName="fill" values="#22d3ee;#fde047;#22d3ee" dur="1.2s" repeatCount="indefinite"/></circle>
+      <circle cx="278" cy="112" r="2.5" fill="#22d3ee"><animate attributeName="fill" values="#22d3ee;#fde047;#22d3ee" dur="1.2s" repeatCount="indefinite"/></circle>
+      <line x1="273" y1="104" x2="273" y2="96" stroke="#e2e8f0" stroke-width="1.5"/><circle cx="273" cy="95" r="2.5" fill="#f87171"><animate attributeName="opacity" values="1;.2;1" dur=".8s" repeatCount="indefinite"/></circle>
+      <rect x="264" y="124" width="6" height="4" fill="#64748b"/><rect x="276" y="124" width="6" height="4" fill="#64748b"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-12 300 112;10 300 112;-12 300 112" dur="1.4s" repeatCount="indefinite"/>
+      <line x1="300" y1="112" x2="288" y2="114" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- floating icons -->
+    <g transform="translate(60 40)">
+      <animateTransform attributeName="transform" type="translate" values="60 40;60 32;60 40" dur="3s" repeatCount="indefinite"/>
+      <circle r="12" fill="#fde047"/><rect x="-5" y="10" width="10" height="6" rx="1" fill="#94a3b8"/>
+      <animate attributeName="opacity" values="1;.5;1" dur="1.6s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(362 40)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="0;360" dur="6s" repeatCount="indefinite"/>
+        <circle r="11" fill="none" stroke="#cbd5e1" stroke-width="6" stroke-dasharray="4 3"/><circle r="5" fill="#cbd5e1"/>
+      </g>
+    </g>
+    <g>
+      <path d="M30 120 h16 l-3 -18 v-12 h-10 v12z" fill="rgba(191,230,255,.4)" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="31" y="108" width="14" height="11" fill="#22c55e" opacity=".8"/>
+      <circle cx="36" cy="104" r="2" fill="#bbf7d0"><animate attributeName="cy" values="114;92" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.6s" repeatCount="indefinite"/></circle>
+      <circle cx="41" cy="104" r="1.5" fill="#bbf7d0"><animate attributeName="cy" values="116;94" dur="1.6s" begin="-0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.6s" begin="-0.8s" repeatCount="indefinite"/></circle>
+    </g>
+    <g font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">
+      <text x="120" y="152">Quan sát</text><text x="209" y="152">Đo đạc</text><text x="300" y="152">Lắp ráp</text>
+    </g>
+  </g>
+</svg>

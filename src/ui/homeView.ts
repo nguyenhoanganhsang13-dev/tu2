@@ -3,6 +3,7 @@ import { getCarouselNeighbors } from '../logic/router';
 import heroSvg from '../assets/slides/hero.svg?raw';
 import themesSvg from '../assets/slides/themes.svg?raw';
 import networkSvg from '../assets/slides/network.svg?raw';
+import classroomSvg from '../assets/slides/classroom.svg?raw';
 
 interface UedCarouselSlide {
   id: string;
@@ -36,9 +37,10 @@ export const UED_CAROUSEL_SLIDES: ReadonlyArray<UedCarouselSlide> = [
   },
   {
     id: 'slide-stem-preview',
-    kind: 'stem-graphic',
-    alt: 'Đồ họa kiểm chứng 22 gợi ý kết nối của AI: 16 đạt chuẩn, 6 bị loại',
-    caption: 'Kiểm chứng 22 gợi ý AI theo Bộ 3 tiêu chí STEM & Thông tư 32/2018',
+    kind: 'animated',
+    svg: classroomSvg,
+    alt: 'Học sinh Tiểu học trải nghiệm STEM: quan sát, đo đạc và lắp ráp mô hình',
+    caption: 'Học sinh Tiểu học trải nghiệm STEM: quan sát, đo đạc, lắp ráp và thử nghiệm',
     ctaLabel: 'Vào Dashboard Phân tích Đề 16',
     targetSection: 'sec-analysis',
   },
